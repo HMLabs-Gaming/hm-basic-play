@@ -1,13 +1,13 @@
 name = "Wavey Capes"
-filename = "waveycapes-fabric-1.11.2-mc26.3.jar"
+filename = "waveycapes-fabric-1.11.4-mc26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "58981c8cb977416472377f1e9f3accdc3c0bd739"
+hash = "4107624b1dc9e9367717c5df2189e2dba91e9383"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8914500
+file-id = 10484114
 project-id = 521594

@@ -1,13 +1,13 @@
 name = "Iris Shaders"
-filename = "iris-fabric-1.11.6+mc26.3.jar"
+filename = "iris-fabric-1.12.4-mc26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "63493cf8c58754bf6b9db297b895aeb17393e4df"
+hash = "5f0fa6765538422f32fd03f8145f7fd99ea16c81"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8888283
+file-id = 10180780
 project-id = 455508
