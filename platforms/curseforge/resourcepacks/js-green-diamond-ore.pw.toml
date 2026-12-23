@@ -1,13 +1,13 @@
 name = "JS Green Diamond Ore"
-filename = "Greenscreen Diamond Ore.zip"
+filename = "js-green-diamond-ore-1.0.1.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ff60b0d8fa438e243d5960cef2c7e4ff36895680"
+hash = "6162b8579cdccca0b14f6c25134449f9fe712396"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8831357
+file-id = 9173848
 project-id = 1686185

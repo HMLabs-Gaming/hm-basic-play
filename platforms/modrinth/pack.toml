@@ -1,13 +1,13 @@
 name = "HM Basic Play"
 author = "henrymmey"
-version = "26.4-1.0.0"
+version = "26.4.1-1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cf7fcf3e3d36875d29d0c5b7a438d9a378adc65d6f0f063a23cf457711ab02b7"
+hash = "05eeb6365c2d1b924351b780315120b73e2973dd414e6a9c28dfee46548ee5f1"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.4"
+minecraft = "26.4.1"

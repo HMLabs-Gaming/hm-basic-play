@@ -1,13 +1,13 @@
 name = "Very Many Players (Fabric)"
-filename = "vmp-fabric-mc26.4-0.2.0-beta.7.240-all.jar"
+filename = "vmp-fabric-mc26.4.1-0.2.0-beta.7.241-all.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "55115f193380e71cef99e8f5aa6e85d6add8db43"
+hash = "4da2bb856bf1e31a7759aac9e6e5f77cb4c9e418"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10436604
+file-id = 10436768
 project-id = 552542
